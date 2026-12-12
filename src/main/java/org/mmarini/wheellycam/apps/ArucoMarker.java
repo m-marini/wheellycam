@@ -37,6 +37,7 @@ import net.sourceforge.argparse4j.impl.Arguments;
 import net.sourceforge.argparse4j.inf.ArgumentParser;
 import net.sourceforge.argparse4j.inf.ArgumentParserException;
 import net.sourceforge.argparse4j.inf.Namespace;
+import nu.pattern.OpenCV;
 import org.eclipse.paho.client.mqttv3.MqttException;
 import org.mmarini.Tuple2;
 import org.mmarini.swing.GridLayoutHelper;
@@ -93,9 +94,9 @@ public class ArucoMarker {
      */
     static {
         try {
-            System.loadLibrary("opencv_java4100");
+            OpenCV.loadLocally();
         } catch (Exception e) {
-            logger.error("Failed to load opencv_java4100", e);
+            logger.error("Failed to load opencv libraries", e);
             throw e;
         }
     }
