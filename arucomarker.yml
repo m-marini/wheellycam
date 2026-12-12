@@ -1,6 +1,6 @@
 ---
 $schema: https://mmarini.org/wheelly/aruco-markers-schema-0.1
-#brokerUrl: tcp://localhost:1883
+brokerUrl: tcp://mm-laptop.local.lan:1883
 mqttUser: wheellyj
 mqttPassword: wheellyj
 #deviceName: wheellyqr

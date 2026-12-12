@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Changed
+
+- Issue [#40](https://github.com/m-marini/wheellycam/issues/40): upgrade opencv library by openpnp
+
 ## [[1.0.0]](https://github.com/m-marini/wheellycam/releases/tag/1.0.0) 2026-11-25
 
 ### Changed

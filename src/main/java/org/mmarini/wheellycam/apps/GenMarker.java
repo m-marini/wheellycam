@@ -28,7 +28,7 @@
 
 package org.mmarini.wheellycam.apps;
 
-import org.opencv.core.Core;
+import nu.pattern.OpenCV;
 import org.opencv.core.Mat;
 import org.opencv.imgcodecs.Imgcodecs;
 import org.opencv.objdetect.Dictionary;
@@ -36,20 +36,22 @@ import org.opencv.objdetect.Objdetect;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
 public class GenMarker {
     private static final Logger logger = LoggerFactory.getLogger(GenMarker.class);
 
     static {
-        System.loadLibrary(Core.NATIVE_LIBRARY_NAME);
+        OpenCV.loadLocally();
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws IOException {
         Dictionary dizionario = Objdetect.getPredefinedDictionary(Objdetect.DICT_4X4_50);
 
         // 2. Definisci i parametri del marcatore da generare
-        new File("markers").mkdirs();
+        Files.createDirectories(Path.of("markers"));
         for (int markerId = 0; markerId < 50; markerId++) {          // L'identificativo numerico del marcatore (da 0 a 49)
             int dimensionePixel = 800;  // Risoluzione dell'immagine quadrata (es. 800x800 pixel)
             int bitBordo = 1;           // Spessore del bordo nero (valore predefinito = 1)

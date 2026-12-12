@@ -28,7 +28,7 @@
 
 package org.mmarini.wheellycam.apps;
 
-import org.opencv.core.Core;
+import nu.pattern.OpenCV;
 import org.opencv.core.Mat;
 import org.opencv.imgcodecs.Imgcodecs;
 import org.opencv.objdetect.ArucoDetector;
@@ -46,7 +46,7 @@ public class DetectAruco {
 
     static {
         // Carica la libreria nativa di OpenCV (assicurati che il percorso sia corretto)
-        System.loadLibrary(Core.NATIVE_LIBRARY_NAME);
+        OpenCV.loadLocally();
     }
 
     public static void main(String[] args) {
