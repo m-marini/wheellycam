@@ -52,15 +52,6 @@
             </includes>
         </fileSet>
         <fileSet>
-            <directory>src/bin</directory>
-            <includes>
-                <include>*.sh</include>
-                <include>*.cmd</include>
-            </includes>
-            <outputDirectory>bin</outputDirectory>
-            <filtered>true</filtered>
-        </fileSet>
-        <fileSet>
             <directory>schemas</directory>
             <outputDirectory>schemas</outputDirectory>
             <includes>
@@ -71,7 +62,7 @@
             <directory>bin</directory>
             <includes>
                 <include>*.sh</include>
-                <include>*.cmd</include>
+                <include>*.ps1</include>
             </includes>
             <outputDirectory>bin</outputDirectory>
             <filtered>true</filtered>
